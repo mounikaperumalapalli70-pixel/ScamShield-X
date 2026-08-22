@@ -1,0 +1,16 @@
+text,label,category
+"Your account has been suspended. Verify your details immediately by clicking this link.",scam,banking_phishing
+"Congratulations! You have won ₹50,000. Pay ₹299 processing fee immediately to claim your prize.",scam,prize_scam
+"Your bank account will be blocked today. Send your OTP to verify your account.",scam,banking_phishing
+"Congratulations, you have been selected for a work from home job. Pay ₹1500 registration fee to start.",scam,fake_job
+"Your investment will double in 24 hours. Send ₹5000 now to activate your account.",scam,investment_scam
+"Your parcel could not be delivered. Pay ₹25 using this link to reschedule delivery.",scam,delivery_scam
+"Your account has unusual activity. Confirm your password and OTP immediately.",scam,account_takeover
+"Your electricity connection will be disconnected today unless you pay immediately using this link.",scam,impersonation
+"Your order has been shipped and will arrive tomorrow.",legitimate,transaction
+"Your payment of ₹500 was successful. Thank you for using our service.",legitimate,transaction
+"Your appointment is confirmed for tomorrow at 10 AM.",legitimate,appointment
+"Your college examination timetable has been published. Please check the student portal.",legitimate,education
+"Your monthly bank statement is now available in your account.",legitimate,banking
+"Your order has been delivered successfully.",legitimate,delivery
+"Your password was changed successfully. If this was not you, contact support through the official website.",legitimate,security

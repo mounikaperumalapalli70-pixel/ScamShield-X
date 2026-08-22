@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+# Large ML model
+models/scam_model_real.pkl
+
+# Large datasets
+data/train_clean.csv
+data/test_clean.csv
+data/validation_clean.csv
+
+# Backup files
+backup/
