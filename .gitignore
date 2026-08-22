@@ -4,8 +4,7 @@ __pycache__/
 .env
 .streamlit/secrets.toml
 
-# Large ML model
-models/scam_model_real.pkl
+
 
 # Large datasets
 data/train_clean.csv
